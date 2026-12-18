@@ -1,0 +1,933 @@
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty
+$ mkdir lab5
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty
+$ cd lab5
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5
+$ git init -b main
+Initialized empty Git repository in C:/Users/user/Desktop/dolgi/Introduction In specialty/lab5/.git/
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git config user.name acwarqq
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git config user.email ievlevios65@gmail.com
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git remote add origin git@github.com:acwarqq/vs-lab5.git
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ touch README.md
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git add .
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git commit -m "chore: init"
+[main (root-commit) 943581c] chore: init
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 README.md
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push -u origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 213 bytes | 213.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git branch dev
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git branch staging
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push -u origin dev staging
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new branch]      dev -> dev
+ * [new branch]      staging -> staging
+branch 'dev' set up to track 'origin/dev'.
+branch 'staging' set up to track 'origin/staging'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout -b feat/lab3-adding-new-file
+Switched to a new branch 'feat/lab3-adding-new-file'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-adding-new-file)
+$ echo "Тут новый функционал и в нем есть ашибка" > info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-adding-new-file)
+$ git add info.txt
+warning: in the working copy of 'info.txt', LF will be replaced by CRLF the next time Git touches it
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-adding-new-file)
+$ git commit -m "feat(file): add info.txt"
+[feat/lab3-adding-new-file 6cc55e8] feat(file): add info.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-adding-new-file)
+$ git push -u origin feat/lab3-adding-new-file
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 350 bytes | 350.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feat/lab3-adding-new-file' on GitHub by visiting:
+remote:      https://github.com/acwarqq/vs-lab5/pull/new/feat/lab3-adding-new-file
+remote:
+        To github.com:acwarqq/vs-lab5.git
+ * [new branch]      feat/lab3-adding-new-file -> feat/lab3-adding-new-file
+branch 'feat/lab3-adding-new-file' set up to track 'origin/feat/lab3-adding-new-file'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-adding-new-file)
+$ git checkout staging
+Switched to branch 'staging'
+Your branch is up to date with 'origin/staging'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git pull origin staging
+remote: Enumerating objects: 2, done.
+remote: Counting objects: 100% (2/2), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 2 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (2/2), 1.74 KiB | 296.00 KiB/s, done.
+From github.com:acwarqq/vs-lab5
+ * branch            staging    -> FETCH_HEAD
+   943581c..b20e17e  staging    -> origin/staging
+Updating 943581c..b20e17e
+Fast-forward
+ info.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout -b fix/lab3-typo-in-file
+Switched to a new branch 'fix/lab3-typo-in-file'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git commit -am "fix(file): fix typo in info.txt"
+[fix/lab3-typo-in-file dcaf4aa] fix(file): fix typo in info.txt
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git push -u origin fix/lab3-typo-in-file
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 329 bytes | 329.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'fix/lab3-typo-in-file' on GitHub by visiting:
+remote:      https://github.com/acwarqq/vs-lab5/pull/new/fix/lab3-typo-in-file
+remote:
+        To github.com:acwarqq/vs-lab5.git
+ * [new branch]      fix/lab3-typo-in-file -> fix/lab3-typo-in-file
+branch 'fix/lab3-typo-in-file' set up to track 'origin/fix/lab3-typo-in-file'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git checkout staging
+Switched to branch 'staging'
+Your branch is up to date with 'origin/staging'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git pull origin staging
+From github.com:acwarqq/vs-lab5
+ * branch            staging    -> FETCH_HEAD
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git pull origin dev
+From github.com:acwarqq/vs-lab5
+ * branch            dev        -> FETCH_HEAD
+   943581c..dea7c80  dev        -> origin/dev
+Updating 943581c..dea7c80
+Fast-forward
+ info.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git merge staging
+Updating dea7c80..b20e17e
+Fast-forward
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git push origin dev
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+   dea7c80..b20e17e  dev -> dev
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag 1.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push origin --tags
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new tag]         1.0.0 -> 1.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout -b hotfix/lab3-add-version-line
+Switched to a new branch 'hotfix/lab3-add-version-line'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git branch
+  dev
+  feat/lab3-adding-new-file
+  fix/lab3-typo-in-file
+* hotfix/lab3-add-version-line
+  main
+  staging
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git status
+On branch hotfix/lab3-add-version-line
+nothing to commit, working tree clean
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git log --oneline
+943581c (HEAD -> hotfix/lab3-add-version-line, tag: 1.0.0, origin/main, main) chore: init
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ cat info.txt
+cat: info.txt: No such file or directory
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git log --oneline
+943581c (HEAD -> main, tag: 1.0.0, origin/main, hotfix/lab3-add-version-line) chore: init
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout staging
+Switched to branch 'staging'
+Your branch is up to date with 'origin/staging'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git pull origin staging
+cat info.txtFrom github.com:acwarqq/vs-lab5
+ * branch            staging    -> FETCH_HEAD
+Already up to date.
+cat info.txtCcat info.txtC
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ cat info.txtC
+cat: info.txtC: No such file or directory
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ cat info.txt
+Тут новый функционал и в нем есть ашибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout -b fix/lab3-typo-in-file
+fatal: a branch named 'fix/lab3-typo-in-file' already exists
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git commit -am "fix(file): fix typo in info.txt"
+On branch staging
+Your branch is up to date with 'origin/staging'.
+
+nothing to commit, working tree clean
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git push -u origin fix/lab3-typo-in-file
+branch 'fix/lab3-typo-in-file' set up to track 'origin/fix/lab3-typo-in-file'.
+Everything up-to-date
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git commit -am "fix(file): fix typo in info.txt"
+[staging 8f9e998] fix(file): fix typo in info.txt
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git push -u origin fix/lab3-typo-in-file
+branch 'fix/lab3-typo-in-file' set up to track 'origin/fix/lab3-typo-in-file'.
+Everything up-to-date
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout staging
+Already on 'staging'
+Your branch is ahead of 'origin/staging' by 1 commit.
+  (use "git push" to publish your local commits)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git pull origin staging
+From github.com:acwarqq/vs-lab5
+ * branch            staging    -> FETCH_HEAD
+Already up to date.
+git checkout dev
+git checkout dev
+git checkout dev
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git pull origin dev
+From github.com:acwarqq/vs-lab5
+ * branch            dev        -> FETCH_HEAD
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git merge staging
+Updating b20e17e..8f9e998
+Fast-forward
+ info.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git push origin dev
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 330 bytes | 330.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To github.com:acwarqq/vs-lab5.git
+   b20e17e..8f9e998  dev -> dev
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+cat info.txtremote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 885 bytes | 6.00 KiB/s, done.
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+   943581c..c81259b  main       -> origin/main
+Updating 943581c..c81259b
+Fast-forward
+ info.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 info.txt
+cat info.txtCcat info.txtC
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ cat info.txt
+Тут новый функционал и в нем есть ашибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout staging
+Switched to branch 'staging'
+Your branch is ahead of 'origin/staging' by 1 commit.
+  (use "git push" to publish your local commits)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git pull origin staging
+From github.com:acwarqq/vs-lab5
+ * branch            staging    -> FETCH_HEAD
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout -b fix/lab3-typo-in-file
+fatal: a branch named 'fix/lab3-typo-in-file' already exists
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git branch
+  dev
+  feat/lab3-adding-new-file
+  fix/lab3-typo-in-file
+  hotfix/lab3-add-version-line
+  main
+* staging
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout -b fix/lab3-typo-in-file
+fatal: a branch named 'fix/lab3-typo-in-file' already exists
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git branch -D fix/lab3-typo-in-file
+Deleted branch fix/lab3-typo-in-file (was dcaf4aa).
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout -b fix/lab3-typo-in-file
+Switched to a new branch 'fix/lab3-typo-in-file'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git status
+On branch fix/lab3-typo-in-file
+nothing to commit, working tree clean
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git status
+On branch fix/lab3-typo-in-file
+nothing to commit, working tree clean
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git branch
+  dev
+  feat/lab3-adding-new-file
+* fix/lab3-typo-in-file
+  hotfix/lab3-add-version-line
+  main
+  staging
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git log --oneline staging..HEAD
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (fix/lab3-typo-in-file)
+$ git checkout staging
+Switched to branch 'staging'
+Your branch is ahead of 'origin/staging' by 1 commit.
+  (use "git push" to publish your local commits)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git pull origin staging
+From github.com:acwarqq/vs-lab5
+ * branch            staging    -> FETCH_HEAD
+Already up to date.
+git checkout devgit checkout devgit checkout dev
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (staging)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git pull origin dev
+From github.com:acwarqq/vs-lab5
+ * branch            dev        -> FETCH_HEAD
+Already up to date.
+git merge staginggit merge staginggit merge staging
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git merge staging
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git push origin dev
+Everything up-to-date
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+cat info.txtcat info.txtcat info.txt
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ cat info.txt
+Тут новый функционал и в нем есть ашибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag -d 1.0.0
+Deleted tag '1.0.0' (was 943581c)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push origin --delete 1.0.0
+To github.com:acwarqq/vs-lab5.git
+ - [deleted]         1.0.0
+git tag 1.0.0git tag 1.0.0git tag 1.0.0
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag 1.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push origin --tags
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new tag]         1.0.0 -> 1.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git branch -D hotfix/lab3-add-version-line
+Deleted branch hotfix/lab3-add-version-line (was 943581c).
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout -b hotfix/lab3-add-version-line
+Switched to a new branch 'hotfix/lab3-add-version-line'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git commit -am "fix(file): add module version"
+[hotfix/lab3-add-version-line 31150e1] fix(file): add module version
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git push -u origin hotfix/lab3-add-version-line
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 377 bytes | 377.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'hotfix/lab3-add-version-line' on GitHub by visiting:
+remote:      https://github.com/acwarqq/vs-lab5/pull/new/hotfix/lab3-add-version-line
+remote:
+        To github.com:acwarqq/vs-lab5.git
+ * [new branch]      hotfix/lab3-add-version-line -> hotfix/lab3-add-version-line
+branch 'hotfix/lab3-add-version-line' set up to track 'origin/hotfix/lab3-add-version-line'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git add info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git commit -m "fix(file): resolve merge conflict with dev"
+On branch hotfix/lab3-add-version-line
+Your branch is up to date with 'origin/hotfix/lab3-add-version-line'.
+
+nothing to commit, working tree clean
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git push origin hotfix/lab3-add-version-line
+To github.com:acwarqq/vs-lab5.git
+ ! [rejected]        hotfix/lab3-add-version-line -> hotfix/lab3-add-version-line (fetch first)
+error: failed to push some refs to 'github.com:acwarqq/vs-lab5.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (hotfix/lab3-add-version-line)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 921 bytes | 460.00 KiB/s, done.
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+   c81259b..6513ef2  main       -> origin/main
+Updating c81259b..6513ef2
+Fast-forward
+ info.txt | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+git tag 1.0.1git tag 1.0.1git tag 1.0.1
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag 1.0.1
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push origin --tags
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new tag]         1.0.1 -> 1.0.1
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout main
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+git taggit taggit tag
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag
+1.0.0
+1.0.1
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+Версия модуля: 1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git log --oneline
+8f9e998 (HEAD -> dev, origin/dev, staging, fix/lab3-typo-in-file) fix(file): fix typo in info.txt
+b20e17e (origin/staging) Merge pull request #2 from acwarqq/dev
+dea7c80 Merge pull request #1 from acwarqq/feat/lab3-adding-new-file
+6cc55e8 (origin/feat/lab3-adding-new-file, feat/lab3-adding-new-file) feat(file): add info.txt
+943581c chore: init
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git reset --hard ХЕШ
+fatal: ambiguous argument 'ХЕШ': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout -b feat/lab3-add-author-info
+Switched to a new branch 'feat/lab3-add-author-info'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git commit -am "feat(file): add author info"
+On branch feat/lab3-add-author-info
+nothing to commit, working tree clean
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git pull origin dev
+remote: Enumerating objects: 2, done.
+remote: Counting objects: 100% (2/2), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 2 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (2/2), 1.75 KiB | 359.00 KiB/s, done.
+From github.com:acwarqq/vs-lab5
+ * branch            dev        -> FETCH_HEAD
+   8f9e998..ea204f0  dev        -> origin/dev
+Updating 8f9e998..ea204f0
+Fast-forward
+ info.txt | 1 +
+ 1 file changed, 1 insertion(+)
+cat info.txtcat info.txtcat info.txt
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+Версия модуля: 1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout feat/lab3-add-author-info
+Switched to branch 'feat/lab3-add-author-info'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git rebase dev
+Successfully rebased and updated refs/heads/feat/lab3-add-author-info.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git add info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git -c core.editor=true rebase --continue
+fatal: no rebase in progress
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git push -u origin feat/lab3-add-author-info
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feat/lab3-add-author-info' on GitHub by visiting:
+remote:      https://github.com/acwarqq/vs-lab5/pull/new/feat/lab3-add-author-info
+remote:
+        To github.com:acwarqq/vs-lab5.git
+ * [new branch]      feat/lab3-add-author-info -> feat/lab3-add-author-info
+branch 'feat/lab3-add-author-info' set up to track 'origin/feat/lab3-add-author-info'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-add-author-info)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+remote: Enumerating objects: 2, done.
+remote: Counting objects: 100% (2/2), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 2 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (2/2), 1.71 KiB | 219.00 KiB/s, done.
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+   6513ef2..f767fc3  main       -> origin/main
+Updating 6513ef2..f767fc3
+Fast-forward
+git tag 1.1.0
+git tag 1.1.0
+git tag 1.1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag 1.1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push origin --tags
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new tag]         1.1.0 -> 1.1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+Версия модуля: 1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag
+1.0.0
+1.0.1
+1.1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ cat info.txt
+Тут новый функционал и в нем есть ошибка
+Версия модуля: 1.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git pull origin dev
+From github.com:acwarqq/vs-lab5
+ * branch            dev        -> FETCH_HEAD
+Already up to date.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (dev)
+$ git checkout -b feat/lab3-change-file-format
+Switched to a new branch 'feat/lab3-change-file-format'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-change-file-format)
+$ nano info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-change-file-format)
+$ git add info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-change-file-format)
+$ git commit
+Aborting commit due to empty commit message.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-change-file-format)
+$ git commit
+[feat/lab3-change-file-format 55ec062] commit
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-change-file-format)
+$ git push -u origin feat/lab3-change-file-format
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 331 bytes | 331.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feat/lab3-change-file-format' on GitHub by visiting:
+remote:      https://github.com/acwarqq/vs-lab5/pull/new/feat/lab3-change-file-format
+remote:
+        To github.com:acwarqq/vs-lab5.git
+ * [new branch]      feat/lab3-change-file-format -> feat/lab3-change-file-format
+branch 'feat/lab3-change-file-format' set up to track 'origin/feat/lab3-change-file-format'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (feat/lab3-change-file-format)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git pull origin main
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 2.58 KiB | 264.00 KiB/s, done.
+From github.com:acwarqq/vs-lab5
+ * branch            main       -> FETCH_HEAD
+   f767fc3..c7cfe92  main       -> origin/main
+Updating f767fc3..c7cfe92
+Fast-forward
+ info.txt | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+git tag 2.0.0
+git tag 2.0.0
+git tag 2.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag 2.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git push origin --tags
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab5.git
+ * [new tag]         2.0.0 -> 2.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git log --oneline --graph --all --decorate
+*   c7cfe92 (HEAD -> main, tag: 2.0.0, origin/main) Merge pull request #10 from acwarqq/staging
+|\
+| *   36e422d Merge pull request #9 from acwarqq/dev
+| |\
+| | *   3fa1ffc Merge pull request #8 from acwarqq/feat/lab3-change-file-format
+| | |\
+| | | * 55ec062 (origin/feat/lab3-change-file-format, feat/lab3-change-file-format) commit
+| | |/
+* | | f767fc3 (tag: 1.1.0) Merge pull request #7 from acwarqq/staging
+|\| |
+| * | 06e482a Merge pull request #6 from acwarqq/dev
+| |\|
+| | *   ea204f0 (origin/feat/lab3-add-author-info, origin/dev, feat/lab3-add-author-info, dev) Merge pull request #5 from acwarqq/hotfix/lab3-add-version-line
+| | |\
+| | | *   cd31f4b Merge branch 'dev' into hotfix/lab3-add-version-line
+| | | |\
+| | | |/
+| | |/|
+| | * | 8f9e998 (staging, fix/lab3-typo-in-file) fix(file): fix typo in info.txt
+| |/ /
+* | |   6513ef2 (tag: 1.0.1) Merge pull request #4 from acwarqq/hotfix/lab3-add-version-line
+|\ \ \
+| | |/
+| |/|
+| * | 31150e1 (origin/hotfix/lab3-add-version-line, hotfix/lab3-add-version-line) fix(file): add mod:
+*   c7cfe92 (HEAD -> main, tag: 2.0.0, origin/main) Merge pull request #10 from acwarqq/staging
+|\
+| *   36e422d Merge pull request #9 from acwarqq/dev
+| |\
+| | *   3fa1ffc Merge pull request #8 from acwarqq/feat/lab3-change-file-format
+| | |\
+| | | * 55ec062 (origin/feat/lab3-change-file-format, feat/lab3-change-file-format) commit
+| | |/
+* | | f767fc3 (tag: 1.1.0) Merge pull request #7 from acwarqq/staging
+|\| |
+| * | 06e482a Merge pull request #6 from acwarqq/dev
+| |\|
+| | *   ea204f0 (origin/feat/lab3-add-author-info, origin/dev, feat/lab3-add-author-info, dev) Merge pull request #5 from acwarqq/hotfix/lab3-add-version-line
+| | |\
+| | | *   cd31f4b Merge branch 'dev' into hotfix/lab3-add-version-line
+| | | |\
+| | | |/
+| | |/|
+| | * | 8f9e998 (staging, fix/lab3-typo-in-file) fix(file): fix typo in info.txt
+| |/ /
+* | |   6513ef2 (tag: 1.0.1) Merge pull request #4 from acwarqq/hotfix/lab3-add-version-line
+|\ \ \
+| | |/
+| |/|
+| * | 31150e1 (origin/hotfix/lab3-add-version-line, hotfix/lab3-add-version-line) fix(file): add module version
+|/ /
+* | c81259b (tag: 1.0.0) Merge pull request #3 from acwarqq/staging
+|\|
+| | * dcaf4aa (origin/fix/lab3-typo-in-file) fix(file): fix typo in info.txt
+| |/
+| * b20e17e (origin/staging) Merge pull request #2 from acwarqq/dev
+|/|
+| * dea7c80 Merge pull request #1 from acwarqq/feat/lab3-adding-new-file
+|/|
+| * 6cc55e8 (origin/feat/lab3-adding-new-file, feat/lab3-adding-new-file) feat(file): add info.txt
+|/
+* 943581c chore: init
+(END)
+*   c7cfe92 (HEAD -> main, tag: 2.0.0, origin/main) Merge pull request #10 from acwarqq/staging
+|\
+| *   36e422d Merge pull request #9 from acwarqq/dev
+| |\
+| | *   3fa1ffc Merge pull request #8 from acwarqq/feat/lab3-change-file-format
+| | |\
+| | | * 55ec062 (origin/feat/lab3-change-file-format, feat/lab3-change-file-format) commit
+| | |/
+* | | f767fc3 (tag: 1.1.0) Merge pull request #7 from acwarqq/staging
+|\| |
+| * | 06e482a Merge pull request #6 from acwarqq/dev
+| |\|
+| | *   ea204f0 (origin/feat/lab3-add-author-info, origin/dev, feat/lab3-add-author-info, dev) Merge pull request #5 from acwarqq/hotfix/lab3-add-version-line
+| | |\
+| | | *   cd31f4b Merge branch 'dev' into hotfix/lab3-add-version-line
+| | | |\
+| | | |/
+| | |/|
+| | * | 8f9e998 (staging, fix/lab3-typo-in-file) fix(file): fix typo in info.txt
+| |/ /
+* | |   6513ef2 (tag: 1.0.1) Merge pull request #4 from acwarqq/hotfix/lab3-add-version-line
+|\ \ \
+| | |/
+| |/|
+| * | 31150e1 (origin/hotfix/lab3-add-version-line, hotfix/lab3-add-version-line) fix(file): add module version
+|/ /
+* | c81259b (tag: 1.0.0) Merge pull request #3 from acwarqq/staging
+|\|
+| | * dcaf4aa (origin/fix/lab3-typo-in-file) fix(file): fix typo in info.txt
+| |/
+| * b20e17e (origin/staging) Merge pull request #2 from acwarqq/dev
+|/|
+| * dea7c80 Merge pull request #1 from acwarqq/feat/lab3-adding-new-file
+|/|
+| * 6cc55e8 (origin/feat/lab3-adding-new-file, feat/lab3-adding-new-file) feat(file): add info.txt
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git tag
+1.0.0
+1.0.1
+1.1.0
+2.0.0
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$ git log -1 --format=%B feat/lab3-change-file-format
+commit
+
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/lab5 (main)
+$
